@@ -2214,13 +2214,27 @@ unless a heading is the very first element in the post content */
     -webkit-overflow-scrolling: touch;
 }
 
-.gh-content .gh-table table {
-    width: 100%;
-    font-family: var(--font-sans);
-    font-size: 1.5rem;
-    vertical-align: top;
-    border-spacing: 0;
-    border-collapse: collapse;
+@media (max-width: 1199px) {
+    .gh-content .gh-table table {
+        width: 100%;
+        font-family: var(--font-sans);
+        font-size: 1.5rem;
+        vertical-align: top;
+        border-spacing: 0;
+        border-collapse: collapse;
+    }
+}
+
+@media (max-width: 767px) {
+    .gh-content .gh-table table {
+        width: 100%;
+        font-family: var(--font-sans);
+        font-size: 1.5rem;
+        white-space: nowrap;
+        vertical-align: top;
+        border-spacing: 0;
+        border-collapse: collapse;
+    }
 }
 
 .gh-content .gh-table table th {
